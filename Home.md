@@ -1,11 +1,8 @@
 Welcome to the Pathogen_Genomics_2025 wiki!
 
-This repository accompanies the Pathogen Genomics 2025 course. It serves as a
---
-collaborative space for exploring pathogen genomes and practicing
-bioinformatics techniques for sequence analysis and interpretation.
+This repository accompanies the Pathogen Genomics 2025 course. It serves as a collaborative space for exploring pathogen genomes and practicing bioinformatics techniques for sequence analysis and interpretation.
 
-## Prerequisites
+# Prerequisites
 
 Before starting, you'll need several command-line tools. We highly recommend installing them in a dedicated Conda environment.
 
@@ -22,11 +19,7 @@ conda activate sars-cov-2-analysis
 ```
 4. **Download Reference Data**: You'll need the SARS-CoV-2 reference genome (Wuhan-Hu-1) and a BED file defining the primer locations for your amplicon scheme (e.g., ARTIC v3/v4).
 
-
-
-# Pathogen Genomics Analysis Workflow
-
-## Table of Contents
+# Table of Contents
 1. [Step 1: Raw Read Quality Control (QC)](Step-1-Raw-Read-Quality-Control-QC)
 2. [Step 2: Read Trimming and Filtering](Step-2-Read-Trimming-and-Filtering)
 3. [Step 3: Alignment to Reference Genome](Step-3-Alignment-to-Reference-Genome)
