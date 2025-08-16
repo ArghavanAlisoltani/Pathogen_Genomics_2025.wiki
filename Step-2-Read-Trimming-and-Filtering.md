@@ -9,7 +9,7 @@ We use Trimmomatic to clean our reads, improving alignment accuracy.
 mkdir -p 2_trimmed_reads
 ```
 ```
-# Run trimmomatic
+# Run trimmomatic on both forward and reverse reads
 trimmomatic PE -phred33 \
   sample_R1.fastq.gz sample_R2.fastq.gz \
   2_trimmed_reads/trimmed_paired_R1.fastq.gz 2_trimmed_reads/trimmed_unpaired_R1.fastq.gz \
